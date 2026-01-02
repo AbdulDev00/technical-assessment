@@ -1,4 +1,5 @@
-import "@testing-library/jest-dom";
+// @ts-nocheck
+require("@testing-library/jest-dom");
 
 // Mock Next.js router
 jest.mock("next/router", () => ({
